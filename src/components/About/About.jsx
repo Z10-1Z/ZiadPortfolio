@@ -43,8 +43,8 @@ export default function About() {
           <p className="text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
             I’m <span className="font-semibold text-indigo-500">Ziad Mohamed</span>, 
             a passionate <span className="font-semibold">Front-End Developer</span> with{" "}
-            <span className="font-semibold text-pink-500">+2 years experience </span>  
-            building modern web applications using React and Next.js.  
+            <span className="font-semibold text-pink-500">3+ years experience </span>  
+            building modern web applications using React.  
             <br />
             <br />
             I love crafting <span className="underline decoration-indigo-400">clean</span>, 
