@@ -67,16 +67,6 @@ export default function Contact() {
             Send Message
           </button>
         </motion.form>
-
-        <div className="text-center mt-10 text-gray-600 dark:text-gray-300">
-          <p>Or reach me directly at:</p>
-          <a
-            href="mailto:ziadmohammed399@gmail.com"
-            className="text-indigo-500 font-semibold hover:underline"
-          >
-            ziadmohammed399@gmail.com
-          </a>
-        </div>
       </div>
     </section>
   );
