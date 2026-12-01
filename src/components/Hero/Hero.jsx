@@ -39,10 +39,6 @@ export default function Hero() {
           Front-End Developer specializing in{" "}
           <span className="font-semibold text-indigo-500 dark:text-indigo-300">
             React.js
-          </span>{" "}
-          and{" "}
-          <span className="font-semibold text-pink-500 dark:text-pink-300">
-            Next.js
           </span>
           . Passionate about crafting modern, responsive web apps.
         </motion.p>
