@@ -1,30 +1,29 @@
 import React from "react";
 import ToDoListPic from "/src/assets/Screenshot (127).png";
-import LandingPagePic from "/src/assets/Screenshot (128).png";
 import PortfolioPic from "/src/assets/Screenshot (129).png";
 import { motion } from "framer-motion";  // eslint-disable-line
 
 const projects = [
   {
+    title: "Graduation Project: Clinic Management System",
+    description: "Full-stack clinic platform with patient, doctor and admin dashboards, appointment booking and invoices. Built with React, Vite and TailwindCSS.",
+    image: null,
+    demo: "https://graduation-project-ivory.vercel.app",
+    code: "https://github.com/Z10-1Z/Graduation_Project",
+  },
+  {
     title: "ToDo List App",
-    description: "A simple and responsive ToDo app built with React for task management.",
+    description: "A simple task manager built with JavaScript, HTML and CSS to add, delete and complete tasks.",
     image: ToDoListPic,
     demo: "https://to-do-list-sigma-two-37.vercel.app/",
     code: "https://github.com/Z10-1Z/ToDoList",
   },
   {
-    title: "Landing Page",
-    description: "Modern and responsive landing page using React and TailwindCSS.",
-    image: LandingPagePic,
-    demo: "https://project-2-theta-nine.vercel.app/",
-    code: "https://github.com/Z10-1Z/Project_2",
-  },
-  {
     title: "Portfolio Website",
-    description: "Personal portfolio built with React, TailwindCSS, and animations.",
+    description: "Personal portfolio built with React, Vite and TailwindCSS, with animations and dark mode.",
     image: PortfolioPic,
-    demo: "#",
-    code: "#",
+    demo: "https://ziad-portfolio-alpha.vercel.app",
+    code: "https://github.com/Z10-1Z/ZiadPortfolio",
   },
 ];
 
@@ -55,7 +54,13 @@ export default function Projects() {
               viewport={{ once: true }}
               className="bg-white dark:bg-gray-800 rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition"
             >
-              <img src={project.image} alt={project.title} className="w-full h-48 object-cover" />
+              {project.image ? (
+                <img src={project.image} alt={project.title} className="w-full h-48 object-cover" />
+              ) : (
+                <div className="w-full h-48 bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center text-white text-xl font-bold px-4">
+                  Clinic Management System
+                </div>
+              )}
               <div className="p-6 text-left">
                 <h3 className="text-xl font-bold text-gray-800 dark:text-gray-100">{project.title}</h3>
                 <p className="text-gray-600 dark:text-gray-300 mt-2">{project.description}</p>
